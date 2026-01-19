@@ -75,7 +75,6 @@ export default function FeaturedCollection() {
             </p>
           </div>
 
-          {/* Products Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-10">
             {watches.map((watch, i) => (
               <div 
@@ -83,7 +82,7 @@ export default function FeaturedCollection() {
                 className="animate-scale-in opacity-0"
                 style={{ animationDelay: `${0.4 + i * 0.1}s`, animationFillMode: "forwards" }}
               >
-                {/* Card */}
+          
                 <div
                   className={`
                     rounded-lg overflow-hidden border transition-all duration-500
@@ -133,7 +132,7 @@ export default function FeaturedCollection() {
             ))}
           </div>
 
-          {/* View All Button */}
+
           <div className="text-center mt-12 sm:mt-16 lg:mt-20">
             <button
               className="bg-gray-900 text-white px-6 sm:px-8 lg:px-10 py-3 sm:py-4

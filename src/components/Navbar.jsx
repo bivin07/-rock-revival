@@ -18,7 +18,7 @@ export default function Navbar() {
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
     }
-    setOpen(false); // Close mobile menu after navigation
+    setOpen(false);
   };
 
   return (
@@ -31,7 +31,7 @@ export default function Navbar() {
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 sm:py-4 flex justify-between items-center">
           
-          {/* Logo */}
+
           <h1 className={`
             text-xl sm:text-2xl lg:text-3xl font-bold tracking-widest transition-all duration-300 
             ${scrolled ? "text-black" : "text-[var(--gold)]"}
@@ -39,7 +39,7 @@ export default function Navbar() {
             ROCK REVIVAL
           </h1>
 
-          {/* Desktop Menu */}
+         
           <ul className={`
             hidden lg:flex gap-6 xl:gap-8 transition-colors duration-300 
             text-sm lg:text-base font-medium
@@ -64,7 +64,6 @@ export default function Navbar() {
             ))}
           </ul>
 
-          {/* Mobile Icon */}
           <button
             className={`
               lg:hidden p-2 rounded-lg transition-all duration-300 
@@ -80,7 +79,6 @@ export default function Navbar() {
           </button>
         </div>
 
-        {/* Mobile Menu */}
         <div className={`
           lg:hidden absolute top-full left-0 w-full
           transition-all duration-300 transform origin-top

@@ -112,10 +112,10 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Divider */}
+
         <div className="border-t border-gray-800"></div>
 
-        {/* Bottom Footer */}
+
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-6">
           <div className="flex flex-col lg:flex-row justify-between items-center gap-4">
             <p className="text-gray-500 text-sm text-center lg:text-left">
@@ -134,7 +134,7 @@ export default function Footer() {
               ))}
             </div>
 
-            {/* Payment Methods */}
+           
             <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
               <span className="text-gray-500 text-xs sm:text-sm mr-2">WE ACCEPT:</span>
               {['VISA', 'MC', 'AMEX', 'PP'].map((card) => (
